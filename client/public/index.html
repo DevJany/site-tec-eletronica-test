@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servitec - Soluções profissionais em eletricidade e eletrônica em João Pessoa - PB">
+    <title>Servitec - Soluções em Eletricidade e Eletrônica</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#inicio">
+                <img src="logo.jpg" alt="Servitec" class="logo-img me-2">
+                <span class="fw-bold">Servitec</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sobre">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicos">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Portfólio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#localizacao">Localização</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <button class="btn btn-link nav-link" id="themeToggle" aria-label="Alternar tema">
+                            <i class="bi bi-moon-fill" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-3 fw-bold mb-3">Servitec</h1>
+                    <h2 class="display-5 fw-semibold text-primary mb-4">Soluções em Eletricidade e Eletrônica</h2>
+                    <p class="lead mb-4">
+                        Serviços profissionais de instalação, manutenção e reparo elétrico e eletrônico
+                        em João Pessoa - PB. Qualidade, segurança e eficiência para sua residência ou empresa.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3">
+                        <a href="#" class="btn btn-primary btn-lg" onclick="abrirWhatsApp('Olá! Gostaria de solicitar um orçamento.')">
+                            <i class="bi bi-whatsapp me-2"></i>Solicitar Orçamento no WhatsApp
+                        </a>
+                        <a href="#contato" class="btn btn-outline-primary btn-lg">
+                            <i class="bi bi-calendar-check me-2"></i>Agendar Serviço
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-icon"></div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="about.jpg" alt="Técnico profissional" class="img-fluid rounded shadow-lg">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-4 fw-bold mb-4">Sobre o Profissional</h2>
+                    <p class="lead mb-4">
+                        A <strong>Servitec</strong> é uma microempresa especializada em serviços de eletricidade 
+                        e eletrônica, oferecendo soluções completas para residências e empresas em João Pessoa - PB.
+                    </p>
+                    <p class="mb-4">
+                        Com uma trajetória sólida no mercado, nosso compromisso é entregar serviços de excelência, 
+                        priorizando a segurança, a qualidade e a satisfação de nossos clientes. Utilizamos 
+                        equipamentos modernos e seguimos rigorosamente as normas técnicas vigentes.
+                    </p>
+                    <p class="mb-4">
+                        Nossa equipe está preparada para atender desde pequenos reparos até projetos complexos 
+                        de instalação elétrica e manutenção de equipamentos eletrônicos.
+                    </p>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-primary fs-5 me-2"></i>
+                                <span>Mais de 10 anos de experiência</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-primary fs-5 me-2"></i>
+                                <span>Técnico qualificado e certificado</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-primary fs-5 me-2"></i>
+                                <span>Atendimento em João Pessoa e região</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-primary fs-5 me-2"></i>
+                                <span>Garantia em todos os serviços</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-primary fs-5 me-2"></i>
+                                <span>Orçamento sem compromisso</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-primary fs-5 me-2"></i>
+                                <span>Atendimento rápido e eficiente</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3">Nossos Serviços</h2>
+                <p class="lead text-muted">
+                    Oferecemos uma ampla gama de serviços especializados em eletricidade e eletrônica
+                    para atender todas as suas necessidades.
+                </p>
+            </div>
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <div class="service-icon mb-3">
+                                <i class="bi bi-lightning-charge-fill"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Instalações Elétricas</h5>
+                            <p class="card-text">
+                                Projetos e instalações elétricas residenciais e comerciais completas, 
+                                seguindo todas as normas de segurança.
+                            </p>
+                            <button class="btn btn-outline-primary w-100" onclick="abrirWhatsApp('Gostaria de solicitar o serviço: Instalações Elétricas')">
+                                Solicitar via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <div class="service-icon mb-3">
+                                <i class="bi bi-tools"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Manutenção Residencial</h5>
+                            <p class="card-text">
+                                Manutenção preventiva e corretiva de sistemas elétricos, troca de disjuntores, 
+                                tomadas e interruptores.
+                            </p>
+                            <button class="btn btn-outline-primary w-100" onclick="abrirWhatsApp('Gostaria de solicitar o serviço: Manutenção Residencial')">
+                                Solicitar via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <div class="service-icon mb-3">
+                                <i class="bi bi-tv"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Consertos Eletrônicos</h5>
+                            <p class="card-text">
+                                Reparo de equipamentos eletrônicos diversos, diagnóstico preciso e soluções eficientes.
+                            </p>
+                            <button class="btn btn-outline-primary w-100" onclick="abrirWhatsApp('Gostaria de solicitar o serviço: Consertos Eletrônicos')">
+                                Solicitar via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <div class="service-icon mb-3">
+                                <i class="bi bi-house-gear"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Serviços em TVs e Equipamentos</h5>
+                            <p class="card-text">
+                                Manutenção e reparo de televisores, aparelhos de som, e outros equipamentos eletrônicos.
+                            </p>
+                            <button class="btn btn-outline-primary w-100" onclick="abrirWhatsApp('Gostaria de solicitar o serviço: Serviços em TVs e Equipamentos')">
+                                Solicitar via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <div class="service-icon mb-3">
+                                <i class="bi bi-cpu"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Automação Residencial</h5>
+                            <p class="card-text">
+                                Instalação de sistemas de automação, iluminação inteligente e controles automatizados.
+                            </p>
+                            <button class="btn btn-outline-primary w-100" onclick="abrirWhatsApp('Gostaria de solicitar o serviço: Automação Residencial')">
+                                Solicitar via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card service-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <div class="service-icon mb-3">
+                                <i class="bi bi-file-earmark-text"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Consultoria Técnica</h5>
+                            <p class="card-text">
+                                Assessoria técnica especializada, laudos, projetos elétricos e orientações profissionais.
+                            </p>
+                            <button class="btn btn-outline-primary w-100" onclick="abrirWhatsApp('Gostaria de solicitar o serviço: Consultoria Técnica')">
+                                Solicitar via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfólio Section -->
+    <section id="portfolio" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3">Portfólio</h2>
+                <p class="lead text-muted">
+                    Confira alguns dos nossos trabalhos realizados com qualidade e profissionalismo.
+                </p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-item">
+                        <img src="portfolio1.jpg" alt="Instalação de Quadro Elétrico" class="img-fluid rounded">
+                        <div class="portfolio-overlay">
+                            <h5>Instalação de Quadro Elétrico</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-item">
+                        <img src="portfolio2.jpg" alt="Manutenção de Painel Elétrico" class="img-fluid rounded">
+                        <div class="portfolio-overlay">
+                            <h5>Manutenção de Painel Elétrico</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-item">
+                        <img src="portfolio3.jpg" alt="Reparo em Sistema Residencial" class="img-fluid rounded">
+                        <div class="portfolio-overlay">
+                            <h5>Reparo em Sistema Residencial</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-item">
+                        <img src="portfolio4.jpg" alt="Instalação Elétrica Completa" class="img-fluid rounded">
+                        <div class="portfolio-overlay">
+                            <h5>Instalação Elétrica Completa</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-item">
+                        <img src="portfolio5.jpg" alt="Reparo de Equipamentos Eletrônicos" class="img-fluid rounded">
+                        <div class="portfolio-overlay">
+                            <h5>Reparo de Equipamentos Eletrônicos</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="portfolio-item">
+                        <img src="portfolio6.jpg" alt="Manutenção de Eletrônicos" class="img-fluid rounded">
+                        <div class="portfolio-overlay">
+                            <h5>Manutenção de Eletrônicos</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localização Section -->
+    <section id="localizacao" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3">Localização</h2>
+                <p class="lead text-muted">
+                    Atendemos João Pessoa e região metropolitana com rapidez e eficiência.
+                </p>
+            </div>
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <div class="map-container rounded shadow">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63476.64209447969!2d-34.90091!3d-7.11532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ace839019aa3d7%3A0x5c0d6f0c0c0c0c0c!2sJo%C3%A3o%20Pessoa%2C%20PB!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="location-info">
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="location-icon me-3">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <div>
+                                <h4 class="fw-bold mb-2">Área de Atendimento</h4>
+                                <p class="text-muted">João Pessoa - PB e região metropolitana</p>
+                            </div>
+                        </div>
+                        <div class="bg-light p-4 rounded mb-4">
+                            <h5 class="fw-bold mb-3">Bairros Atendidos</h5>
+                            <p class="mb-2">
+                                Atendemos todos os bairros de João Pessoa, incluindo Manaíra, Tambaú, 
+                                Cabo Branco, Bessa, Bancários, Mangabeira, Centro e demais regiões da cidade.
+                            </p>
+                            <p class="mb-0">
+                                Também realizamos atendimentos em cidades próximas como Bayeux, Santa Rita, 
+                                Cabedelo e Conde.
+                            </p>
+                        </div>
+                        <a href="https://www.google.com/maps/place/João+Pessoa,+PB" target="_blank" class="btn btn-primary btn-lg">
+                            <i class="bi bi-box-arrow-up-right me-2"></i>Abrir no Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-4 fw-bold mb-3">Contato e Agendamento</h2>
+                <p class="lead text-muted">
+                    Entre em contato conosco para solicitar um orçamento ou agendar um serviço.
+                </p>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <h3 class="fw-bold mb-4">Fale Conosco</h3>
+                    <p class="mb-4">
+                        Estamos prontos para atender você! Entre em contato através do formulário 
+                        ao lado ou pelos nossos canais de atendimento.
+                    </p>
+                    <div class="contact-info">
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="contact-icon me-3">
+                                <i class="bi bi-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">WhatsApp</h5>
+                                <p class="text-muted mb-1">(83) 9 9999-9999</p>
+                                <a href="#" class="text-primary" onclick="abrirWhatsApp('Olá! Gostaria de mais informações.')">
+                                    Enviar mensagem
+                                </a>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="contact-icon me-3">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">E-mail</h5>
+                                <p class="text-muted mb-0">contato@servitec.com.br</p>
+                            </div>
+                        </div>
+                        <div class="bg-warning bg-opacity-10 p-4 rounded border border-warning">
+                            <h5 class="fw-bold mb-2">Horário de Atendimento</h5>
+                            <p class="mb-0">
+                                Segunda a Sexta: 8h às 18h<br>
+                                Sábado: 8h às 12h
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="card shadow-sm">
+                        <div class="card-body p-4">
+                            <form action="https://formsubmit.co/seu-email@exemplo.com" method="POST" id="contactForm">
+                                <!-- FormSubmit Configuration -->
+                                <input type="hidden" name="_captcha" value="false">
+                                <input type="hidden" name="_subject" value="Novo contato - Servitec">
+                                <input type="text" name="_honey" style="display:none">
+                                
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Nome Completo *</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">E-mail *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Telefone *</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="service" class="form-label">Tipo de Serviço *</label>
+                                    <select class="form-select" id="service" name="service" required>
+                                        <option value="">Selecione o serviço</option>
+                                        <option value="Instalações Elétricas">Instalações Elétricas</option>
+                                        <option value="Manutenção Residencial">Manutenção Residencial</option>
+                                        <option value="Consertos Eletrônicos">Consertos Eletrônicos</option>
+                                        <option value="Serviços em TVs">Serviços em TVs</option>
+                                        <option value="Automação Residencial">Automação Residencial</option>
+                                        <option value="Consultoria Técnica">Consultoria Técnica</option>
+                                        <option value="Outro">Outro</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Mensagem *</label>
+                                    <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="bi bi-send me-2"></i>Enviar Mensagem
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="logo.jpg" alt="Servitec" class="logo-img me-2">
+                        <h5 class="mb-0 fw-bold">Servitec</h5>
+                    </div>
+                    <p class="text-light-emphasis">
+                        Soluções profissionais em eletricidade e eletrônica em João Pessoa - PB. 
+                        Qualidade e segurança em cada serviço.
+                    </p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">Contato</h5>
+                    <p class="text-light-emphasis mb-1">João Pessoa - PB</p>
+                    <p class="text-light-emphasis mb-1">Telefone: (83) 9 9999-9999</p>
+                    <p class="text-light-emphasis mb-0">E-mail: contato@servitec.com.br</p>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">Redes Sociais</h5>
+                    <div class="d-flex gap-2 mb-3">
+                        <a href="https://www.instagram.com/servitec.jp" target="_blank" class="btn btn-outline-light btn-sm">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" onclick="abrirWhatsApp('Olá! Gostaria de mais informações.')" class="btn btn-outline-light btn-sm">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                    </div>
+                    <p class="text-light-emphasis">
+                        Siga-nos no Instagram: <strong>@servitec.jp</strong>
+                    </p>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                <p class="mb-2 mb-sm-0 text-light-emphasis">
+                    © <span id="currentYear"></span> Servitec. Todos os direitos reservados.
+                </p>
+                <button class="btn btn-outline-light btn-sm" id="backToTop">
+                    <i class="bi bi-arrow-up me-1"></i>Voltar ao topo
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
